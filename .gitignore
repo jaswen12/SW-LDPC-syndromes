@@ -1,0 +1,6 @@
+.DS_Store
+.idea/
+Python_Source/.idea/
+Python_Source/.venv/
+__pycache__/
+*.py[cod]
